@@ -1,0 +1,7 @@
+{
+  "name": "watsunagi_assistant",
+  "description": "A quiet knowledge organization space for craftsmen, researchers, and managers. It automatically organizes spoken or typed information, which can then be searched using natural language or voice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
